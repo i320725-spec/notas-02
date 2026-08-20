@@ -16,3 +16,12 @@ if (a > b and a > c) :
 		print(a, b, c)
 	else: print(a, c, b)
 elif (b > a and b > c): 
+.
+.
+.
+
+
+# pedra papel e tesoura
+pedra > tesoura
+tesoura > papel
+papel > pedra
